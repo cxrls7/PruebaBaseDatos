@@ -155,5 +155,4 @@ Extra-credit views and stored procedure are in
 
 - **Developer:** Carlos Molina
 - **Clan:** Puerta de Oro
-- **Program:** Riwi — Módulo 4, Bases de Datos Relacionales
 - **Database name:** `bd_carlos_molina_puerta_de_oro`
